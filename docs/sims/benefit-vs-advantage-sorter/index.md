@@ -1,7 +1,7 @@
 ---
 title: "Benefit vs Advantage Sorter"
 description: "A six-card sorting quiz in which learners classify value-proposition statements from Jordan's dog-grooming idea as customer Benefits or founder Advantages, with immediate feedback on every card."
-image: /sims/benefit-vs-advantage-sorter/benefit-vs-advantage-sorter.png
+image: sims/benefit-vs-advantage-sorter/benefit-vs-advantage-sorter.png
 og:image: /sims/benefit-vs-advantage-sorter/benefit-vs-advantage-sorter.png
 twitter:image: /sims/benefit-vs-advantage-sorter/benefit-vs-advantage-sorter.png
 social:

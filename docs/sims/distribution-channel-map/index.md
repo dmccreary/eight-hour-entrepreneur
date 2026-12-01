@@ -1,7 +1,7 @@
 ---
 title: "Distribution Channel Map"
 description: "An interactive scatter plot that places eight distribution channels by cost and reach, so learners can compare them and judge which ones fit an early-stage venture with limited resources."
-image: /sims/distribution-channel-map/distribution-channel-map.png
+image: sims/distribution-channel-map/distribution-channel-map.png
 og:image: /sims/distribution-channel-map/distribution-channel-map.png
 twitter:image: /sims/distribution-channel-map/distribution-channel-map.png
 social:

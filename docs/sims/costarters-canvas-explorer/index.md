@@ -1,7 +1,7 @@
 ---
 title: "CO.STARTERS Canvas Explorer"
 description: "A clickable map of the 11-block CO.STARTERS Canvas, filled in with Jordan's Session 1 dog-grooming answers, showing each block's guiding question, definition, example answer, and chapter."
-image: /sims/costarters-canvas-explorer/costarters-canvas-explorer.png
+image: sims/costarters-canvas-explorer/costarters-canvas-explorer.png
 og:image: /sims/costarters-canvas-explorer/costarters-canvas-explorer.png
 twitter:image: /sims/costarters-canvas-explorer/costarters-canvas-explorer.png
 social:

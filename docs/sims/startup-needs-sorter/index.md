@@ -1,7 +1,7 @@
 ---
 title: "Startup Needs Sorter"
 description: "A six-card sorting quiz in which learners classify items Jordan is considering buying as a Genuine Need or a want that can wait, with immediate feedback on every card."
-image: /sims/startup-needs-sorter/startup-needs-sorter.png
+image: sims/startup-needs-sorter/startup-needs-sorter.png
 og:image: /sims/startup-needs-sorter/startup-needs-sorter.png
 twitter:image: /sims/startup-needs-sorter/startup-needs-sorter.png
 social:

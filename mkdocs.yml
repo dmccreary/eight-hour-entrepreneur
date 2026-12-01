@@ -8,17 +8,15 @@ site_description: 'An interactive intelligent textbook for an intensive, virtual
 site_author: 'Valerie Lockhart'
 site_url: 'https://dmccreary.github.io/eight-hour-entrepreneur/'
 
-# Hooks — runs local Python before/after page processing.
-# `plugins/social_override.py` injects og:title, og:description, og:image,
-# og:type, og:url, and twitter:* meta tags on every page using each page's
-# frontmatter `title:` / `description:` / `image:` (falling back to the site-
-# wide values and `img/cover.png`). This is the Cairo-free path to social-
-# media previews — works without `pip install "mkdocs-material[imaging]"`.
-# If the `social` plugin below is ever enabled, the same hook also rewrites
-# its auto-generated `/assets/images/social/...` URLs to point at the
-# declared cover image. Verify the result with `bk-check-social-cover`.
+# Hooks — MkDocs-only. Zensical never loads `hooks:` entries, so the
+# per-page social-preview meta tags (og:image/twitter:image, driven by each
+# page's `image:` frontmatter) are implemented as a theme override instead
+# (see `theme.custom_dir` / overrides/main.html below), which works on both
+# builders. The one hook kept here is a MkDocs-only `mkdocs serve` warning
+# (see hooks/mkdocs_serve_warning.py) — it stays silent on `mkdocs build`,
+# so `mkdocs build --strict` is unaffected, and Zensical ignores it entirely.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Repository
 repo_name: 'GitHub Repo'
@@ -115,6 +113,7 @@ nav:
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
       - Mascot Rendering Test: learning-graph/mascot-test.md
+      - Glossary Quality Report: learning-graph/glossary-quality-report.md
       - FAQ Quality Report: learning-graph/faq-quality-report.md
       - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
       - Quiz Generation Report: learning-graph/quiz-generation-report.md
@@ -152,6 +151,8 @@ nav:
 # Theme configuration
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   # Once a logo is generated, point this at docs/img/logo.png or a mascot pose:
   logo: img/mascot/welcome.png
   favicon: img/favicon.ico
@@ -222,17 +223,18 @@ extra_css:
 # extra_javascript:
 #   - js/extra.js
 
-# Exclude prompt scratch files and TODOs from build/search/sitemap
+# Exclude prompt scratch files, TODOs, and skill session logs from
+# build/search/sitemap. Globs are substring-match (`**/*image-prompt*.md`),
+# not prefix-anchored, so they also catch variants like
+# `cover-image-prompt.md` and `mascot/image-prompts.md`.
 exclude_docs: |
-  **/image-prompt*.md
-  **/image-prompts*.md
-  **/cover-prompt.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
   **/TODO.md
+  **/logs/*.md
 
-# Rebuild on changes during `mkdocs serve`
-watch:
-  - docs
-  - mkdocs.yml
+# No `watch:` block: both builders already watch docs_dir and the config
+# file natively, with or without an explicit `watch:` entry for them.
 
 # Extra
 extra:

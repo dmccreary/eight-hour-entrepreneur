@@ -1,7 +1,7 @@
 ---
 title: "Cohort Safety Signal Sorter"
 description: "A six-card sorting quiz in which learners classify moments from a live cohort session as Safety-Building or Safety-Eroding, with immediate feedback on every card."
-image: /sims/cohort-safety-signal-sorter/cohort-safety-signal-sorter.png
+image: sims/cohort-safety-signal-sorter/cohort-safety-signal-sorter.png
 og:image: /sims/cohort-safety-signal-sorter/cohort-safety-signal-sorter.png
 twitter:image: /sims/cohort-safety-signal-sorter/cohort-safety-signal-sorter.png
 social:

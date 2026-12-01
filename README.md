@@ -79,11 +79,18 @@ Then open `http://localhost:8000` in your browser.
 
 ### Deploy to GitHub Pages
 
+This site builds with [Zensical](https://zensical.org/) and deploys
+automatically via GitHub Actions (`.github/workflows/docs.yml`) on every push
+to `main` — no manual `mkdocs gh-deploy` step is needed or used.
+
+To build locally with Zensical:
+
 ```bash
-mkdocs gh-deploy
+zensical build
 ```
 
-This builds the site and pushes it to the `gh-pages` branch.
+`mkdocs build --strict` remains the authoritative local correctness check
+(it catches nav/link issues Zensical doesn't flag yet).
 
 ### Usage
 

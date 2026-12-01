@@ -1,7 +1,7 @@
 ---
 title: "Symptom vs Root Cause Drill-Down"
 description: "Learners apply the repeated why technique to Priya's first interview complaint, choosing the answer that explains each layer until they reach the root cause, with feedback on every dead end."
-image: /sims/symptom-root-cause-drilldown/symptom-root-cause-drilldown.png
+image: sims/symptom-root-cause-drilldown/symptom-root-cause-drilldown.png
 og:image: /sims/symptom-root-cause-drilldown/symptom-root-cause-drilldown.png
 twitter:image: /sims/symptom-root-cause-drilldown/symptom-root-cause-drilldown.png
 social:

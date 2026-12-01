@@ -1,7 +1,7 @@
 ---
 title: "One-Sentence Value Proposition Builder"
 description: "Learners compose a one-sentence value proposition from four parts: target customer, core benefit, founder advantage, and main alternative. The sentence updates live, with feedback on missing parts, generic words, and read time."
-image: /sims/one-sentence-value-proposition-builder/one-sentence-value-proposition-builder.png
+image: sims/one-sentence-value-proposition-builder/one-sentence-value-proposition-builder.png
 og:image: /sims/one-sentence-value-proposition-builder/one-sentence-value-proposition-builder.png
 twitter:image: /sims/one-sentence-value-proposition-builder/one-sentence-value-proposition-builder.png
 social:

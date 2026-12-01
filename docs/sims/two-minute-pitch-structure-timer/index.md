@@ -1,7 +1,7 @@
 ---
 title: "Two-Minute Pitch Structure and Timer"
 description: "Learners study the four timed sections of Jordan's two-minute pitch (Problem, Solution, Evidence, Ask), then rehearse their own pitch against a 120-second countdown that highlights each section on time."
-image: /sims/two-minute-pitch-structure-timer/two-minute-pitch-structure-timer.png
+image: sims/two-minute-pitch-structure-timer/two-minute-pitch-structure-timer.png
 og:image: /sims/two-minute-pitch-structure-timer/two-minute-pitch-structure-timer.png
 twitter:image: /sims/two-minute-pitch-structure-timer/two-minute-pitch-structure-timer.png
 social:

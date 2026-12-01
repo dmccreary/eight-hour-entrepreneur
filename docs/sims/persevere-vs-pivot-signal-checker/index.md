@@ -1,7 +1,7 @@
 ---
 title: "Persevere vs Pivot Signal Checker"
 description: "Learners set three validation evidence signals to see whether the pattern supports a persevere, pivot, or kill decision, then judge the evidence from four practice ventures and get feedback on each signal."
-image: /sims/persevere-vs-pivot-signal-checker/persevere-vs-pivot-signal-checker.png
+image: sims/persevere-vs-pivot-signal-checker/persevere-vs-pivot-signal-checker.png
 og:image: /sims/persevere-vs-pivot-signal-checker/persevere-vs-pivot-signal-checker.png
 twitter:image: /sims/persevere-vs-pivot-signal-checker/persevere-vs-pivot-signal-checker.png
 social:

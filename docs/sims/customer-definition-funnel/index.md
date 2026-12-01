@@ -1,7 +1,7 @@
 ---
 title: "Customer Definition Funnel"
 description: "A step-through funnel that narrows Priya's meal-prep market from families who eat dinner down to Dana, one persona, showing each stage's definition, the filter that narrowed it, and a concrete example."
-image: /sims/customer-definition-funnel/customer-definition-funnel.png
+image: sims/customer-definition-funnel/customer-definition-funnel.png
 og:image: /sims/customer-definition-funnel/customer-definition-funnel.png
 twitter:image: /sims/customer-definition-funnel/customer-definition-funnel.png
 social:

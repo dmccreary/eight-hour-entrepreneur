@@ -1,7 +1,7 @@
 ---
 title: "Competitive Landscape Map"
 description: "Learners differentiate the five kinds of alternative to Jordan's mobile dog-grooming idea, from the do-nothing alternative to a direct competitor, by how directly each solves the same problem."
-image: /sims/competitive-landscape-map/competitive-landscape-map.png
+image: sims/competitive-landscape-map/competitive-landscape-map.png
 og:image: /sims/competitive-landscape-map/competitive-landscape-map.png
 twitter:image: /sims/competitive-landscape-map/competitive-landscape-map.png
 social:

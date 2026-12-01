@@ -1,7 +1,7 @@
 ---
 title: "The Field Discovery Window Rhythm"
 description: "A step-through timeline of the four-week course showing what happens in each 2-hour live session and each 7-day Field Discovery Window, and how each one feeds the next."
-image: /sims/field-discovery-window-rhythm/field-discovery-window-rhythm.png
+image: sims/field-discovery-window-rhythm/field-discovery-window-rhythm.png
 og:image: /sims/field-discovery-window-rhythm/field-discovery-window-rhythm.png
 twitter:image: /sims/field-discovery-window-rhythm/field-discovery-window-rhythm.png
 social:

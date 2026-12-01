@@ -1,7 +1,7 @@
 ---
 title: "Minimum Viable Offer Slider"
 description: "Learners drag an Offer Scope slider to shrink or grow Jordan's mobile dog-grooming offer and see which features are the essential core and which are removable add-ons."
-image: /sims/minimum-viable-offer-slider/minimum-viable-offer-slider.png
+image: sims/minimum-viable-offer-slider/minimum-viable-offer-slider.png
 og:image: /sims/minimum-viable-offer-slider/minimum-viable-offer-slider.png
 twitter:image: /sims/minimum-viable-offer-slider/minimum-viable-offer-slider.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Leading vs Open-Ended Question Sorter"
 description: "A six-card sorting quiz in which learners classify discovery-interview questions as open-ended or leading, with immediate feedback and an open-ended rewrite of every leading question."
-image: /sims/leading-vs-open-ended-sorter/leading-vs-open-ended-sorter.png
+image: sims/leading-vs-open-ended-sorter/leading-vs-open-ended-sorter.png
 og:image: /sims/leading-vs-open-ended-sorter/leading-vs-open-ended-sorter.png
 twitter:image: /sims/leading-vs-open-ended-sorter/leading-vs-open-ended-sorter.png
 social:

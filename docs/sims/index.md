@@ -1,7 +1,7 @@
 ---
 title: "List of MicroSims for The Eight-Hour Entrepreneur"
 description: "A list of all the interactive MicroSims used in The Eight-Hour Entrepreneur, from the Idea Trap Cycle to the Two-Minute Pitch Timer."
-image: /img/cover.png
+image: img/cover.png
 og:image: /img/cover.png
 hide:
     toc

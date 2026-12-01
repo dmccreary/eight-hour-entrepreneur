@@ -1,7 +1,7 @@
 ---
 title: "30-Day Launch Roadmap Timeline"
 description: "A step-through timeline of Jordan's 30-day launch plan showing each week's plan, weekly milestone, and weekly target, and how the four weeks build toward launch readiness."
-image: /sims/thirty-day-launch-roadmap-timeline/thirty-day-launch-roadmap-timeline.png
+image: sims/thirty-day-launch-roadmap-timeline/thirty-day-launch-roadmap-timeline.png
 og:image: /sims/thirty-day-launch-roadmap-timeline/thirty-day-launch-roadmap-timeline.png
 twitter:image: /sims/thirty-day-launch-roadmap-timeline/thirty-day-launch-roadmap-timeline.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: "Break-Even Calculator"
 description: "Learners adjust price, cost per sale, and fixed monthly cost sliders to calculate how many sales a lean venture needs to break even, starting from Jordan's $40 dog-grooming session."
-image: /sims/break-even-calculator/break-even-calculator.png
+image: sims/break-even-calculator/break-even-calculator.png
 og:image: /sims/break-even-calculator/break-even-calculator.png
 twitter:image: /sims/break-even-calculator/break-even-calculator.png
 social:

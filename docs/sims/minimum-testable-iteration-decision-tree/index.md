@@ -1,7 +1,7 @@
 ---
 title: "Minimum Testable Iteration Decision Tree"
 description: "Learners judge whether service before product, manual before automated, and pre-selling before building apply to Jordan's or Priya's venture, then justify the minimum testable iteration the three judgments produce."
-image: /sims/minimum-testable-iteration-decision-tree/minimum-testable-iteration-decision-tree.png
+image: sims/minimum-testable-iteration-decision-tree/minimum-testable-iteration-decision-tree.png
 og:image: /sims/minimum-testable-iteration-decision-tree/minimum-testable-iteration-decision-tree.png
 twitter:image: /sims/minimum-testable-iteration-decision-tree/minimum-testable-iteration-decision-tree.png
 social:
