@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/eight-hour-entrepreneur/)
 [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Uses Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -21,7 +22,7 @@ The course operationalizes a single philosophy — **Clarity → Validation → 
 
 Seven-day gaps between sessions act as "Field Discovery Windows," pushing founders out of the idea trap and into real conversations with prospective customers before they build anything. Rather than a multi-year business plan, the outcome is a milestone-driven **30-day launch plan** backed by peer accountability and lean, low-capital validation methods.
 
-The book is built as a **Level 2+ intelligent textbook**: a learning graph of 300 interconnected concepts drives prerequisite-ordered chapters, each paired with an interactive MicroSim, a glossary entry set, a quiz, and a curated, annotated reference list. Content was generated and curated with [Claude AI](https://claude.ai) skills on top of MkDocs Material, following the 2001 revision of Bloom's Taxonomy for its learning outcomes.
+The book is built as a **Level 2+ intelligent textbook**: a learning graph of 300 interconnected concepts drives prerequisite-ordered chapters, each paired with an interactive MicroSim, a glossary entry set, a quiz, and a curated, annotated reference list. Content was generated and curated with [Claude AI](https://claude.ai) skills on top of MkDocs Material (which also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), following the 2001 revision of Bloom's Taxonomy for its learning outcomes.
 
 ## Site Status and Metrics
 
@@ -58,7 +59,8 @@ cd eight-hour-entrepreneur
 This project uses MkDocs with the Material theme:
 
 ```bash
-pip install mkdocs mkdocs-material
+pip install mkdocs mkdocs-material   # the established builder
+pip install zensical                 # the new one
 ```
 
 ### Build and Serve Locally
@@ -67,12 +69,14 @@ Build the static site:
 
 ```bash
 mkdocs build --strict
+zensical build -s
 ```
 
 Serve locally with live reload:
 
 ```bash
 mkdocs serve
+zensical serve
 ```
 
 Then open `http://localhost:8000` in your browser.
@@ -162,6 +166,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Beautiful, responsive documentation theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** — Creative coding library from NYU ITP powering most of the MicroSims
 - **[vis-network](https://visjs.org/)** and **[Chart.js](https://www.chartjs.org/)** — Network and chart visualizations used in several MicroSims
 - **[Python](https://www.python.org/)** — Content-generation tooling, metrics reporting, and the social-preview hook
